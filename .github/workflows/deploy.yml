@@ -4,10 +4,6 @@ on:
   push:
     branches: ['main']
   workflow_dispatch:
-  schedule:
-    # Refresh the static Nord Pool JSON: every 20 min 09:00-14:40 UTC (covers ~10:30-15:00 UK in GMT and BST) plus a daily run
-    - cron: '*/20 9-14 * * *'
-    - cron: '30 0 * * *'
 
 permissions:
   contents: read
